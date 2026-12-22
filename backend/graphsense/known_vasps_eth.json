@@ -1,0 +1,594 @@
+{
+  "0xdemovasp000000000000000000000000000003": {
+    "vasp_id": "demo_exchange",
+    "vasp_name": "Demo Exchange (offline fallback)",
+    "label": "Synthetic address used only when live Etherscan data is unavailable",
+    "currency": "ETH",
+    "source": "internal demo fallback",
+    "confidence": "demo_only"
+  },
+  "0xbe0eb53f46cd790cd13851d5eff43d12404d33e8": {
+    "vasp_id": "binance",
+    "vasp_name": "Binance",
+    "label": "binance reserve wallets ETH",
+    "currency": "ETH",
+    "source": "https://www.binance.com/en/blog/community/our-commitment-to-transparency-2895840147147652626",
+    "confidence": "service_data"
+  },
+  "0xf977814e90da44bfa03b6295a0616a897441acec": {
+    "vasp_id": "binance",
+    "vasp_name": "Binance",
+    "label": "binance reserve wallets ETH",
+    "currency": "ETH",
+    "source": "https://www.binance.com/en/blog/community/our-commitment-to-transparency-2895840147147652626",
+    "confidence": "service_data"
+  },
+  "0x5a52e96bacdabb82fd05763e25335261b270efcb": {
+    "vasp_id": "binance",
+    "vasp_name": "Binance",
+    "label": "binance reserve wallets ETH",
+    "currency": "ETH",
+    "source": "https://www.binance.com/en/blog/community/our-commitment-to-transparency-2895840147147652626",
+    "confidence": "service_data"
+  },
+  "0x28c6c06298d514db089934071355e5743bf21d60": {
+    "vasp_id": "binance",
+    "vasp_name": "Binance",
+    "label": "binance reserve wallets ETH",
+    "currency": "ETH",
+    "source": "https://www.binance.com/en/blog/community/our-commitment-to-transparency-2895840147147652626",
+    "confidence": "service_data"
+  },
+  "0x9696f59e4d72e237be84ffd425dcad154bf96976": {
+    "vasp_id": "binance",
+    "vasp_name": "Binance",
+    "label": "binance reserve wallets ETH",
+    "currency": "ETH",
+    "source": "https://www.binance.com/en/blog/community/our-commitment-to-transparency-2895840147147652626",
+    "confidence": "service_data"
+  },
+  "0x21a31ee1afc51d94c2efccaa2092ad1028285549": {
+    "vasp_id": "binance",
+    "vasp_name": "Binance",
+    "label": "binance reserve wallets ETH",
+    "currency": "ETH",
+    "source": "https://www.binance.com/en/blog/community/our-commitment-to-transparency-2895840147147652626",
+    "confidence": "service_data"
+  },
+  "0xdfd5293d8e347dfe59e90efd55b2956a1343963d": {
+    "vasp_id": "binance",
+    "vasp_name": "Binance",
+    "label": "binance reserve wallets ETH",
+    "currency": "ETH",
+    "source": "https://www.binance.com/en/blog/community/our-commitment-to-transparency-2895840147147652626",
+    "confidence": "service_data"
+  },
+  "0x56eddb7aa87536c09ccc2793473599fd21a8b17f": {
+    "vasp_id": "binance",
+    "vasp_name": "Binance",
+    "label": "binance reserve wallets ETH",
+    "currency": "ETH",
+    "source": "https://www.binance.com/en/blog/community/our-commitment-to-transparency-2895840147147652626",
+    "confidence": "service_data"
+  },
+  "0x4976a4a02f38326660d17bf34b431dc6e2eb2327": {
+    "vasp_id": "binance",
+    "vasp_name": "Binance",
+    "label": "binance reserve wallets ETH",
+    "currency": "ETH",
+    "source": "https://www.binance.com/en/blog/community/our-commitment-to-transparency-2895840147147652626",
+    "confidence": "service_data"
+  },
+  "0xa344c7ada83113b3b56941f6e85bf2eb425949f3": {
+    "vasp_id": "binance",
+    "vasp_name": "Binance",
+    "label": "binance reserve wallets USDC",
+    "currency": "ETH",
+    "source": "https://www.binance.com/en/blog/community/our-commitment-to-transparency-2895840147147652626",
+    "confidence": "service_data"
+  },
+  "0x47ac0fb4f2d84898e4d9e7b4dab3c24507a6d503": {
+    "vasp_id": "binance",
+    "vasp_name": "Binance",
+    "label": "binance reserve wallets USDT",
+    "currency": "ETH",
+    "source": "https://www.binance.com/en/blog/community/our-commitment-to-transparency-2895840147147652626",
+    "confidence": "service_data"
+  },
+  "0x77134cbc06cb00b66f4c7e623d5fdbf6777635ec": {
+    "vasp_id": "bitfinex",
+    "vasp_name": "Bitfinex",
+    "label": "bitfinex ETH/ERC20 hot wallet",
+    "currency": "ETH",
+    "source": "https://github.com/bitfinexcom/pub/blob/main/wallets.txt",
+    "confidence": "service_data"
+  },
+  "0x742d35cc6634c0532925a3b844bc454e4438f44e": {
+    "vasp_id": "bitfinex",
+    "vasp_name": "Bitfinex",
+    "label": "bitfinex ETH/ERC20 cold wallet",
+    "currency": "ETH",
+    "source": "https://github.com/bitfinexcom/pub/blob/main/wallets.txt",
+    "confidence": "service_data"
+  },
+  "0xc61b9bb3a7a0767e3179713f3a5c7a9aedce193c": {
+    "vasp_id": "bitfinex",
+    "vasp_name": "Bitfinex",
+    "label": "bitfinex ETH/ERC20 cold wallet",
+    "currency": "ETH",
+    "source": "https://github.com/bitfinexcom/pub/blob/main/wallets.txt",
+    "confidence": "service_data"
+  },
+  "0x876eabf441b2ee5b5b0554fd502a8e0600950cfa": {
+    "vasp_id": "bitfinex",
+    "vasp_name": "Bitfinex",
+    "label": "bitfinex ETH/ERC20 (old) hot wallet",
+    "currency": "ETH",
+    "source": "https://github.com/bitfinexcom/pub/blob/main/wallets.txt",
+    "confidence": "service_data"
+  },
+  "0x618f37d7ff7b140e604172466cd42d1ec35e0544": {
+    "vasp_id": "bitfinex",
+    "vasp_name": "Bitfinex",
+    "label": "bitfinex Ethereum Classic hot wallet",
+    "currency": "ETH",
+    "source": "https://github.com/bitfinexcom/pub/blob/main/wallets.txt",
+    "confidence": "service_data"
+  },
+  "0x88037f361891a0b5de3c0c30632fbca7db2d341f": {
+    "vasp_id": "bitfinex",
+    "vasp_name": "Bitfinex",
+    "label": "bitfinex Ethereum Classic cold wallet",
+    "currency": "ETH",
+    "source": "https://github.com/bitfinexcom/pub/blob/main/wallets.txt",
+    "confidence": "service_data"
+  },
+  "0x1db92e2eebc8e0c075a02bea49a2935bcd2dfcf4": {
+    "vasp_id": "bybit",
+    "vasp_name": "Bybit",
+    "label": "Bybit reserve wallets",
+    "currency": "ETH",
+    "source": "https://blog.bybit.com/en-US/post/statement-from-ben-on-bybit-s-wallets-bltfb7a70c50462875b/",
+    "confidence": "service_data"
+  },
+  "0xa7a93fd0a276fc1c0197a5b5623ed117786eed06": {
+    "vasp_id": "bybit",
+    "vasp_name": "Bybit",
+    "label": "Bybit reserve wallets",
+    "currency": "ETH",
+    "source": "https://blog.bybit.com/en-US/post/statement-from-ben-on-bybit-s-wallets-bltfb7a70c50462875b/",
+    "confidence": "service_data"
+  },
+  "0xe1ab8c08294f8ee707d4efa458eab8bbeeb09215": {
+    "vasp_id": "bybit",
+    "vasp_name": "Bybit",
+    "label": "Bybit reserve wallets",
+    "currency": "ETH",
+    "source": "https://blog.bybit.com/en-US/post/statement-from-ben-on-bybit-s-wallets-bltfb7a70c50462875b/",
+    "confidence": "service_data"
+  },
+  "0xee5b5b923ffce93a870b3104b7ca09c3db80047a": {
+    "vasp_id": "bybit",
+    "vasp_name": "Bybit",
+    "label": "Bybit reserve wallets",
+    "currency": "ETH",
+    "source": "https://blog.bybit.com/en-US/post/statement-from-ben-on-bybit-s-wallets-bltfb7a70c50462875b/",
+    "confidence": "service_data"
+  },
+  "0x72a53cdbbcc1b9efa39c834a540550e23463aacb": {
+    "vasp_id": "cryptocom",
+    "vasp_name": "Crypto.com",
+    "label": "crypto.com ERC20 reserves",
+    "currency": "ETH",
+    "source": "https://twitter.com/kris/status/1591036632664518657",
+    "confidence": "service_data"
+  },
+  "0x7758e507850da48cd47df1fb5f875c23e3340c50": {
+    "vasp_id": "cryptocom",
+    "vasp_name": "Crypto.com",
+    "label": "crypto.com ERC20 reserves",
+    "currency": "ETH",
+    "source": "https://twitter.com/kris/status/1591036632664518657",
+    "confidence": "service_data"
+  },
+  "0xcffad3200574698b78f32232aa9d63eabd290703": {
+    "vasp_id": "cryptocom",
+    "vasp_name": "Crypto.com",
+    "label": "crypto.com ERC20 reserves",
+    "currency": "ETH",
+    "source": "https://twitter.com/kris/status/1591036632664518657",
+    "confidence": "service_data"
+  },
+  "0x6262998ced04146fa42253a5c0af90ca02dfd2a3": {
+    "vasp_id": "cryptocom",
+    "vasp_name": "Crypto.com",
+    "label": "crypto.com ERC20 reserves",
+    "currency": "ETH",
+    "source": "https://twitter.com/kris/status/1591036632664518657",
+    "confidence": "service_data"
+  },
+  "0x77021d475e36b3ab1921a0e3a8380f069d3263de": {
+    "vasp_id": "deribit",
+    "vasp_name": "Deribit",
+    "label": "deribit reserves",
+    "currency": "ETH",
+    "source": "https://insights.deribit.com/exchange-updates/deribit-wallet-holdings/",
+    "confidence": "service_data"
+  },
+  "0x5f397b62502e255f68382791947d54c4b2d37f09": {
+    "vasp_id": "deribit",
+    "vasp_name": "Deribit",
+    "label": "deribit reserves",
+    "currency": "ETH",
+    "source": "https://insights.deribit.com/exchange-updates/deribit-wallet-holdings/",
+    "confidence": "service_data"
+  },
+  "0xcfee6efec3471874022e205f4894733c42cbbf64": {
+    "vasp_id": "deribit",
+    "vasp_name": "Deribit",
+    "label": "deribit reserves",
+    "currency": "ETH",
+    "source": "https://insights.deribit.com/exchange-updates/deribit-wallet-holdings/",
+    "confidence": "service_data"
+  },
+  "0x2eed6a08fb89a5cd111efa33f8dca46cfbeb370f": {
+    "vasp_id": "deribit",
+    "vasp_name": "Deribit",
+    "label": "deribit reserves",
+    "currency": "ETH",
+    "source": "https://insights.deribit.com/exchange-updates/deribit-wallet-holdings/",
+    "confidence": "service_data"
+  },
+  "0x6b378be3c9642ccf25b1a27facb8ace24ac34a12": {
+    "vasp_id": "deribit",
+    "vasp_name": "Deribit",
+    "label": "deribit reserves",
+    "currency": "ETH",
+    "source": "https://insights.deribit.com/exchange-updates/deribit-wallet-holdings/",
+    "confidence": "service_data"
+  },
+  "0xa7e15ef7c01b58ebe5ef74aa73625ae4b11fe754": {
+    "vasp_id": "deribit",
+    "vasp_name": "Deribit",
+    "label": "deribit reserves",
+    "currency": "ETH",
+    "source": "https://insights.deribit.com/exchange-updates/deribit-wallet-holdings/",
+    "confidence": "service_data"
+  },
+  "0x062448f804191128d71fc72e10a1d13bd7308e7e": {
+    "vasp_id": "deribit",
+    "vasp_name": "Deribit",
+    "label": "deribit reserves",
+    "currency": "ETH",
+    "source": "https://insights.deribit.com/exchange-updates/deribit-wallet-holdings/",
+    "confidence": "service_data"
+  },
+  "0xa0f6121319a34f24653fb82addc8dd268af5b9e1": {
+    "vasp_id": "deribit",
+    "vasp_name": "Deribit",
+    "label": "deribit reserves",
+    "currency": "ETH",
+    "source": "https://insights.deribit.com/exchange-updates/deribit-wallet-holdings/",
+    "confidence": "service_data"
+  },
+  "0x904cc2b2694ffa78f04708d6f7de205108213126": {
+    "vasp_id": "deribit",
+    "vasp_name": "Deribit",
+    "label": "deribit reserves",
+    "currency": "ETH",
+    "source": "https://insights.deribit.com/exchange-updates/deribit-wallet-holdings/",
+    "confidence": "service_data"
+  },
+  "0xa929022c9107643515f5c777ce9a910f0d1e490c": {
+    "vasp_id": "huobi",
+    "vasp_name": "Huobi",
+    "label": "huobi reserve wallets BETH",
+    "currency": "ETH",
+    "source": "https://www.huobi.com/support/en-us/detail/24922606430831",
+    "confidence": "service_data"
+  },
+  "0x18709e89bd403f470088abdacebe86cc60dda12e": {
+    "vasp_id": "huobi",
+    "vasp_name": "Huobi",
+    "label": "huobi reserve wallets ETH",
+    "currency": "ETH",
+    "source": "https://www.huobi.com/support/en-us/detail/24922606430831",
+    "confidence": "service_data"
+  },
+  "0xcac725bef4f114f728cbcfd744a731c2a463c3fc": {
+    "vasp_id": "huobi",
+    "vasp_name": "Huobi",
+    "label": "huobi reserve wallets ETH",
+    "currency": "ETH",
+    "source": "https://www.huobi.com/support/en-us/detail/24922606430831",
+    "confidence": "service_data"
+  },
+  "0x0511509a39377f1c6c78db4330fbfcc16d8a602f": {
+    "vasp_id": "huobi",
+    "vasp_name": "Huobi",
+    "label": "huobi reserve wallets HT",
+    "currency": "ETH",
+    "source": "https://www.huobi.com/support/en-us/detail/24922606430831",
+    "confidence": "service_data"
+  },
+  "0x1205e4f0d2f02262e667fd72f95a68913b4f7462": {
+    "vasp_id": "huobi",
+    "vasp_name": "Huobi",
+    "label": "huobi reserve wallets HT",
+    "currency": "ETH",
+    "source": "https://www.huobi.com/support/en-us/detail/24922606430831",
+    "confidence": "service_data"
+  },
+  "0xe4818f8fde0c977a01da4fa467365b8bf22b071e": {
+    "vasp_id": "huobi",
+    "vasp_name": "Huobi",
+    "label": "huobi reserve wallets HT",
+    "currency": "ETH",
+    "source": "https://www.huobi.com/support/en-us/detail/24922606430831",
+    "confidence": "service_data"
+  },
+  "0x5c985e89dde482efe97ea9f1950ad149eb73829b": {
+    "vasp_id": "huobi",
+    "vasp_name": "Huobi",
+    "label": "huobi reserve wallets HT",
+    "currency": "ETH",
+    "source": "https://www.huobi.com/support/en-us/detail/24922606430831",
+    "confidence": "service_data"
+  },
+  "0xc589b275e60dda57ad7e117c6dd837ab524a5666": {
+    "vasp_id": "huobi",
+    "vasp_name": "Huobi",
+    "label": "huobi reserve wallets SHIB",
+    "currency": "ETH",
+    "source": "https://www.huobi.com/support/en-us/detail/24922606430831",
+    "confidence": "service_data"
+  },
+  "0x30741289523c2e4d2a62c7d6722686d14e723851": {
+    "vasp_id": "huobi",
+    "vasp_name": "Huobi",
+    "label": "huobi reserve wallets XCN",
+    "currency": "ETH",
+    "source": "https://www.huobi.com/support/en-us/detail/24922606430831",
+    "confidence": "service_data"
+  },
+  "0xd6216fc19db775df9774a6e33526131da7d19a2c": {
+    "vasp_id": "kucoin",
+    "vasp_name": "KuCoin",
+    "label": "kucoin reserve wallets",
+    "currency": "ETH",
+    "source": "https://www.kucoin.com/blog/transparency-and-trust-a-detailed-list-of-kucoin-s-wallets",
+    "confidence": "service_data"
+  },
+  "0xcad621da75a66c7a8f4ff86d30a2bf981bfc8fdd": {
+    "vasp_id": "kucoin",
+    "vasp_name": "KuCoin",
+    "label": "kucoin reserve wallets",
+    "currency": "ETH",
+    "source": "https://www.kucoin.com/blog/transparency-and-trust-a-detailed-list-of-kucoin-s-wallets",
+    "confidence": "service_data"
+  },
+  "0xd89350284c7732163765b23338f2ff27449e0bf5": {
+    "vasp_id": "kucoin",
+    "vasp_name": "KuCoin",
+    "label": "kucoin reserve wallets",
+    "currency": "ETH",
+    "source": "https://www.kucoin.com/blog/transparency-and-trust-a-detailed-list-of-kucoin-s-wallets",
+    "confidence": "service_data"
+  },
+  "0xb8e6d31e7b212b2b7250ee9c26c56cebbfbe6b23": {
+    "vasp_id": "kucoin",
+    "vasp_name": "KuCoin",
+    "label": "kucoin reserve wallets",
+    "currency": "ETH",
+    "source": "https://www.kucoin.com/blog/transparency-and-trust-a-detailed-list-of-kucoin-s-wallets",
+    "confidence": "service_data"
+  },
+  "0xec30d02f10353f8efc9601371f56e808751f396f": {
+    "vasp_id": "kucoin",
+    "vasp_name": "KuCoin",
+    "label": "kucoin USDT reserves",
+    "currency": "ETH",
+    "source": "https://www.kucoin.com/blog/transparency-and-trust-a-detailed-list-of-kucoin-s-wallets",
+    "confidence": "service_data"
+  },
+  "0x88bd4d3e2997371bceefe8d9386c6b5b4de60346": {
+    "vasp_id": "kucoin",
+    "vasp_name": "KuCoin",
+    "label": "kucoin USDT reserves",
+    "currency": "ETH",
+    "source": "https://www.kucoin.com/blog/transparency-and-trust-a-detailed-list-of-kucoin-s-wallets",
+    "confidence": "service_data"
+  },
+  "0xf16e9b0d03470827a95cdfd0cb8a8a3b46969b91": {
+    "vasp_id": "kucoin",
+    "vasp_name": "KuCoin",
+    "label": "kucoin USDC reserves",
+    "currency": "ETH",
+    "source": "https://www.kucoin.com/blog/transparency-and-trust-a-detailed-list-of-kucoin-s-wallets",
+    "confidence": "service_data"
+  },
+  "0x738cf6903e6c4e699d1c2dd9ab8b67fcdb3121ea": {
+    "vasp_id": "kucoin",
+    "vasp_name": "KuCoin",
+    "label": "kucoin USDC reserves",
+    "currency": "ETH",
+    "source": "https://www.kucoin.com/blog/transparency-and-trust-a-detailed-list-of-kucoin-s-wallets",
+    "confidence": "service_data"
+  },
+  "0x1692e170361cefd1eb7240ec13d048fd9af6d667": {
+    "vasp_id": "kucoin",
+    "vasp_name": "KuCoin",
+    "label": "kucoin USDC reserves",
+    "currency": "ETH",
+    "source": "https://www.kucoin.com/blog/transparency-and-trust-a-detailed-list-of-kucoin-s-wallets",
+    "confidence": "service_data"
+  },
+  "0x5041ed759dd4afc3a72b8192c143f72f4724081a": {
+    "vasp_id": "okex",
+    "vasp_name": "OKX",
+    "label": "okx ERC20 reserves",
+    "currency": "ETH",
+    "source": "https://twitter.com/okx/status/1590812545346330624",
+    "confidence": "service_data"
+  },
+  "0xcba38020cd7b6f51df6afaf507685add148f6ab6": {
+    "vasp_id": "okex",
+    "vasp_name": "OKX",
+    "label": "okx ERC20 reserves",
+    "currency": "ETH",
+    "source": "https://twitter.com/okx/status/1590812545346330624",
+    "confidence": "service_data"
+  },
+  "0x461249076b88189f8ac9418de28b365859e46bfd": {
+    "vasp_id": "okex",
+    "vasp_name": "OKX",
+    "label": "okx ERC20 reserves",
+    "currency": "ETH",
+    "source": "https://twitter.com/okx/status/1590812545346330624",
+    "confidence": "service_data"
+  },
+  "0xc5451b523d5fffe1351337a221688a62806ad91a": {
+    "vasp_id": "okex",
+    "vasp_name": "OKX",
+    "label": "okx ERC20 reserves",
+    "currency": "ETH",
+    "source": "https://twitter.com/okx/status/1590812545346330624",
+    "confidence": "service_data"
+  },
+  "0x42436286a9c8d63aafc2eebbca193064d68068f2": {
+    "vasp_id": "okex",
+    "vasp_name": "OKX",
+    "label": "okx ERC20 reserves",
+    "currency": "ETH",
+    "source": "https://twitter.com/okx/status/1590812545346330624",
+    "confidence": "service_data"
+  },
+  "0x69a722f0b5da3af02b4a205d6f0c285f4ed8f396": {
+    "vasp_id": "okex",
+    "vasp_name": "OKX",
+    "label": "okx ERC20 reserves",
+    "currency": "ETH",
+    "source": "https://twitter.com/okx/status/1590812545346330624",
+    "confidence": "service_data"
+  },
+  "0xc708a1c712ba26dc618f972ad7a187f76c8596fd": {
+    "vasp_id": "okex",
+    "vasp_name": "OKX",
+    "label": "okx ERC20 reserves",
+    "currency": "ETH",
+    "source": "https://twitter.com/okx/status/1590812545346330624",
+    "confidence": "service_data"
+  },
+  "0x6fb624b48d9299674022a23d92515e76ba880113": {
+    "vasp_id": "okex",
+    "vasp_name": "OKX",
+    "label": "okx ERC20 reserves",
+    "currency": "ETH",
+    "source": "https://twitter.com/okx/status/1590812545346330624",
+    "confidence": "service_data"
+  },
+  "0xf59869753f41db720127ceb8dbb8afaf89030de4": {
+    "vasp_id": "okex",
+    "vasp_name": "OKX",
+    "label": "okx ERC20 reserves",
+    "currency": "ETH",
+    "source": "https://twitter.com/okx/status/1590812545346330624",
+    "confidence": "service_data"
+  },
+  "0x65a0947ba5175359bb457d3b34491edf4cbf7997": {
+    "vasp_id": "okex",
+    "vasp_name": "OKX",
+    "label": "okx ERC20 reserves",
+    "currency": "ETH",
+    "source": "https://twitter.com/okx/status/1590812545346330624",
+    "confidence": "service_data"
+  },
+  "0x4d19c0a5357bc48be0017095d3c871d9afc3f21d": {
+    "vasp_id": "okex",
+    "vasp_name": "OKX",
+    "label": "okx ERC20 reserves",
+    "currency": "ETH",
+    "source": "https://twitter.com/okx/status/1590812545346330624",
+    "confidence": "service_data"
+  },
+  "0x5c52cc7c96bde8594e5b77d5b76d042cb5fae5f2": {
+    "vasp_id": "okex",
+    "vasp_name": "OKX",
+    "label": "okx ERC20 reserves",
+    "currency": "ETH",
+    "source": "https://twitter.com/okx/status/1590812545346330624",
+    "confidence": "service_data"
+  },
+  "0xe9172daf64b05b26eb18f07ac8d6d723acb48f99": {
+    "vasp_id": "okex",
+    "vasp_name": "OKX",
+    "label": "okx ERC20 reserves",
+    "currency": "ETH",
+    "source": "https://twitter.com/okx/status/1590812545346330624",
+    "confidence": "service_data"
+  },
+  "0x42b86a269fb3d5368d880c519badaba77ec00130": {
+    "vasp_id": "swissborg",
+    "vasp_name": "SwissBorg",
+    "label": "swisborg reserve wallets",
+    "currency": "ETH",
+    "source": "https://portfolio.nansen.ai/dashboard/APE-C3CMH1",
+    "confidence": "service_data"
+  },
+  "0x5770815b0c2a09a43c9e5aecb7e2f3886075b605": {
+    "vasp_id": "swissborg",
+    "vasp_name": "SwissBorg",
+    "label": "swisborg reserve wallets",
+    "currency": "ETH",
+    "source": "https://portfolio.nansen.ai/dashboard/APE-C3CMH1",
+    "confidence": "service_data"
+  },
+  "0x5cedc1923c33b253aedf24bf038eee6cbbb68a6a": {
+    "vasp_id": "swissborg",
+    "vasp_name": "SwissBorg",
+    "label": "swisborg reserve wallets",
+    "currency": "ETH",
+    "source": "https://portfolio.nansen.ai/dashboard/APE-C3CMH1",
+    "confidence": "service_data"
+  },
+  "0x6cf9aa65ebad7028536e353393630e2340ca6049": {
+    "vasp_id": "swissborg",
+    "vasp_name": "SwissBorg",
+    "label": "swisborg reserve wallets",
+    "currency": "ETH",
+    "source": "https://portfolio.nansen.ai/dashboard/APE-C3CMH1",
+    "confidence": "service_data"
+  },
+  "0x7153d2ef9f14a6b1bb2ed822745f65e58d836c3f": {
+    "vasp_id": "swissborg",
+    "vasp_name": "SwissBorg",
+    "label": "swisborg reserve wallets",
+    "currency": "ETH",
+    "source": "https://portfolio.nansen.ai/dashboard/APE-C3CMH1",
+    "confidence": "service_data"
+  },
+  "0x87cbc48075d7aa1760ac71c41e8bc289b6a31f56": {
+    "vasp_id": "swissborg",
+    "vasp_name": "SwissBorg",
+    "label": "swisborg reserve wallets",
+    "currency": "ETH",
+    "source": "https://portfolio.nansen.ai/dashboard/APE-C3CMH1",
+    "confidence": "service_data"
+  },
+  "0x94596096320a6b4eab43556ad1ed8c4c3d51c9aa": {
+    "vasp_id": "swissborg",
+    "vasp_name": "SwissBorg",
+    "label": "swisborg reserve wallets",
+    "currency": "ETH",
+    "source": "https://portfolio.nansen.ai/dashboard/APE-C3CMH1",
+    "confidence": "service_data"
+  },
+  "0xcde4c1b984f3f02f997ecff9980b06316de2577d": {
+    "vasp_id": "swissborg",
+    "vasp_name": "SwissBorg",
+    "label": "swisborg reserve wallets",
+    "currency": "ETH",
+    "source": "https://portfolio.nansen.ai/dashboard/APE-C3CMH1",
+    "confidence": "service_data"
+  }
+}
